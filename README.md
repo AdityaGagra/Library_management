@@ -2,6 +2,8 @@
 
 A lightweight, interactive **Library Management System** built with **Python** and **Streamlit** to manage book catalogs, member registrations, book issuing/returning, automatic overdue fine calculations, and CSV reporting.
 
+Live app: https://library-management07.streamlit.app
+
 ## ✨ Features
 
 - **Real-Time KPI Dashboard:** Live metrics for total book titles, available vs. total copies, registered members, active loans, overdue loans, and total fines.
